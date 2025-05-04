@@ -16,6 +16,14 @@ SFY's Blade is a craftable Hardmode, post-mechanical boss sword.
 
 Its best modifier is *Legendary*.
 
+h2. Crafting
+
+h3. Recipes
+
+* Mythril Anvil
+** Volcano
+** Soul of Might (20)
+
 h2. History
 
 0.1 - Added
