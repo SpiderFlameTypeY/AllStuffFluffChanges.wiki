@@ -1,1 +1,1 @@
-[SFY's Blade](https://github.com/SpiderFlameTypeY/AllStuffFluffChanges/wiki/SFYs-Blade)
+![](https://github.com/SpiderFlameTypeY/AllStuffFluffChanges/blob/master/Content/Items/Weapons/SFYsBlade.png)[SFY's Blade](https://github.com/SpiderFlameTypeY/AllStuffFluffChanges/wiki/SFYs-Blade)
