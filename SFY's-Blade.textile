@@ -10,7 +10,7 @@ h1. SFY's Blade
 *Tooltip*: 'From a long, long time ago'
 *Inflicts Debuff*: On Fire! (100% Chance)
 *Debuff Duration*: 5 Seconds
-*Rarity*: [[https://terraria.wiki.gg/images/3/3e/Rarity_color_5_big.png?7cbc1e
+*Rarity*: [[https://terraria.wiki.gg/images/3/3e/Rarity_color_5_big.png]]
 
 SFY's Blade is a craftable Hardmode, post-mechanical boss sword.
 
