@@ -1,3 +1,3 @@
 Welcome to the AllStuffFluffChanges wiki!
 
-Weapons
+[Weapons](https://github.com/SpiderFlameTypeY/AllStuffFluffChanges/wiki/Weapons)
