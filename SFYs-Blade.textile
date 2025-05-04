@@ -1,0 +1,21 @@
+h1. SFY's Blade
+
+[[https://github.com/SpiderFlameTypeY/AllStuffFluffChanges/blob/master/Content/Items/Weapons/SFYsBlade.png]]
+
+*Type*: Weapon
+*Damage*: 90 (Melee)
+*Knockback*: 8 (Very Strong)
+*Critical Chance*: 6%
+*Use Time*: 20 (Very Fast)
+*Tooltip*: 'From a long, long time ago'
+*Inflicts Debuff*: On Fire! (100% Chance)
+*Debuff Duration*: 5 Seconds
+*Rarity*: [[https://terraria.wiki.gg/images/1/18/Rarity_color_4.png]]
+
+SFY's Blade is a craftable Hardmode, post-mechanical boss sword.
+
+Its best modifier is *Legendary*.
+
+h2. History
+
+0.1 - Added
