@@ -20,7 +20,7 @@ h2. Crafting
 
 h3. Recipes
 
-* Mythril Anvil
+* Mythril Anvil or Orichalcum Anvil
 ** Volcano
 ** Soul of Might (20)
 
