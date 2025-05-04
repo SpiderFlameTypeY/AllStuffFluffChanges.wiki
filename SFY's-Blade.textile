@@ -3,7 +3,7 @@ h1. SFY's Blade
 [[https://github.com/SpiderFlameTypeY/AllStuffFluffChanges/blob/master/Content/Items/Weapons/SFYsBlade.png]]
 
 *Type*: Weapon
-*Damage*: 90 (Melee)
+*Damage*: 90 (True Melee)
 *Knockback*: 8 (Very Strong)
 *Critical Chance*: 6%
 *Use Time*: 20 (Very Fast)
