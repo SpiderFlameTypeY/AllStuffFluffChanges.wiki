@@ -1,1 +1,1 @@
-SFY's Blade
+[SFY's Blade](https://github.com/SpiderFlameTypeY/AllStuffFluffChanges/wiki/Weapons)
