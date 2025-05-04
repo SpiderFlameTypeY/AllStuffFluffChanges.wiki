@@ -12,7 +12,7 @@ h1. SFY's Blade
 *Debuff Duration*: 5 Seconds
 *Rarity*: [[https://terraria.wiki.gg/images/3/3e/Rarity_color_5_big.png]]
 
-SFY's Blade is a craftable Hardmode, post-mechanical boss sword and the direct upgrade to Volcano.
+SFY's Blade is a craftable Hardmode, post-mechanical boss sword and the direct upgrade to the Volcano.
 
 Its best modifier is *Legendary*.
 
